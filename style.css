@@ -72,7 +72,24 @@ border-radius: 5px;
   justify-content: center;
   align-items: center;
 }
-
+.help{
+  padding: 70px;
+  font-size: 20px;
+  background-color: #F2F7FF;
+display: flex;
+align-items: center;
+justify-content: space-around;
+}
+.end div{
+  width: 200px;
+  border-radius: 10px;
+  padding: 10px;
+  background-color: white;}
+.end p{color: gray;}
+.end{display: flex;
+flex-wrap: wrap;
+gap: 20px;
+}
 
 
 
