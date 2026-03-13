@@ -119,6 +119,50 @@ padding: 15px 30px;}
 .quest button{display: flex;
 align-items: center;
 gap: 10px;}
+footer{max-width: 1200px;
+margin: auto;
+background-color: #094B72;
+display: flex;
+padding: 40px 0;
+align-items: center;
+justify-content: space-around;
+color: white;}
+footer aside{display:flex ;
+}
+footer ul{list-style: none;
+line-height: 30px;}
+.tah{background-color: #004D7B;
+color: white;
+max-width: 1200px;
+margin: auto;
+display: flex;
+justify-content: space-around;
+align-items: center;}
+@media(max-width:500px){
+  header ul{display: none;}
+.legal{display: flex;
+  flex-direction: column;
+justify-content: left;
+width: 380px;
+padding: 0;
+margin: 0;}
+.kul{width: 350px;}
+.legal p, .legal h1{font-size: 18px;
+}
+.maida{width: 350px;}
+.right img{width: 350px;}
+.right div{width: 200px;
+margin: 0;}
+.help{flex-direction: column;}
+.client div{width: 350px;}
+.quest{flex-direction: column;}
+.quest h1, .quest p{width: 350px;
+text-align: center;}
+footer{flex-direction: column;}
+.tah{flex-direction: column;}
+
+}
+
 
 
 
