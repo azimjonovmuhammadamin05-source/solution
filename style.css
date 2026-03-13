@@ -102,6 +102,16 @@ justify-content: space-evenly;
 .some nav{
   width: 250px;
   border-right: 1px solid white;}
+.client{text-align: center;
+  padding: 30px 0;
+  background-color: #F2F7FF;}
+  .client div{width: 500px;
+  background-color: #fff;
+padding: 10px;
+border-radius: 10px;}
+.client nav{display: flex;
+justify-content: space-around;}
+
 
 
 
