@@ -1,0 +1,36 @@
+@mixin center {
+    display: flex;
+    align-items: center;
+}
+
+header {
+    @include center;
+    justify-content: space-around;
+}
+
+header ul {
+    @include center;
+    list-style: none;
+    gap: 20px;
+}
+
+main {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.legal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.left {
+    max-width: 50%;
+}
+
+.right img {
+    max-width: 100%;
+    height: auto;
+}
