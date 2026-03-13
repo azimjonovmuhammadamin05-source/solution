@@ -111,7 +111,14 @@ padding: 10px;
 border-radius: 10px;}
 .client nav{display: flex;
 justify-content: space-around;}
-
+.quest{display: flex;
+  font-size: 20px;
+justify-content: space-around;
+padding: 15px 30px;}
+.quest p{width: 600px;}
+.quest button{display: flex;
+align-items: center;
+gap: 10px;}
 
 
 
