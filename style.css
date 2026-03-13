@@ -90,7 +90,18 @@ justify-content: space-around;
 flex-wrap: wrap;
 gap: 20px;
 }
-
+.some{
+  text-align: center;
+  background-color: #094B72;
+  color: white;
+  padding: 20px;
+}
+.some aside{display: flex;
+justify-content: space-evenly;
+}
+.some nav{
+  width: 250px;
+  border-right: 1px solid white;}
 
 
 
